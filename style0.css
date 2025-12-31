@@ -1,0 +1,39 @@
+body{
+    overflow-x: hidden;
+}
+
+.aa{
+    background-color: turquoise;
+    color: rgb(192, 55, 55);
+    width: 100%;
+    height: 100px;
+    font-size: medium;
+
+}
+.aa img{
+    width: 100px;
+    height: 100px;
+    position: fixed;
+   border: 4px solid rgb(245, 220, 222);
+   border-radius: 50%;
+
+}
+.bb a{
+    position: relative;
+    left: 800px;
+    padding-left: 50px;
+    text-decoration: none;
+    font-size: large;
+}
+.bb :hover{
+    color: rgb(255, 0, 85);
+}
+.bb a :hover{
+    color: yellow;
+}
+.cc img{
+height: 700px;
+width: 700px;
+border: none;
+border-radius: none;
+}
